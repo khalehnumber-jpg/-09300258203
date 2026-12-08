@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khalehnumber-jpg.github.io/-09300258203/sitemap.xml
